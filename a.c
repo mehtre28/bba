@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main()
-int a=10;
-int b=12;
-sum = a+b;
+int c=10;
+int d=12;
+sum = c+d;
 printf("sum=%d/n,"sum)
